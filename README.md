@@ -17,4 +17,4 @@ A fun memory card game inspired by Jujutsu Kaisen.
 This game is made for Reddit's Game of the Day Hackathon. Play directly inside Reddit!
 
 ## Author
-Built by [Emerure ogheneyoma] from Oghara, Delta State
+Built by [Emerure ogheneyoma] from Oghara, Delta Stat
